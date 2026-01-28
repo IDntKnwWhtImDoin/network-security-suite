@@ -1,0 +1,40 @@
+# Scan results
+network_scans/
+*.nmap
+*.gnmap
+*.xml
+
+# Baseline files
+.network_baseline/
+
+# Logs
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Editor and tool specific
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+
+# Sensitive data
+config.local
+secrets/
+*.key
+*.pem
+
+# Scan output subdirectories
+ssl_tests/
+web_scans/
+
+# Cloned tools
+testssl.sh/
+
+# Test outputs
+test_results/
+temp/
